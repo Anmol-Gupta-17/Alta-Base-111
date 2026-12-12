@@ -1,0 +1,1 @@
+# Write a program that takes the original price of an item, a discount percentage, and a sales tax percentage. Calculate the final payable price. Note: Discount is applied first to the original price, and tax is applied on the discounted price.
