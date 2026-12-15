@@ -1,7 +1,7 @@
-n = int(input())
+Write a program that prints numbers from 1 to N. For multiples of 3, print 'Fizz' instead of the number. For multiples of 5, print 'Buzz'. For numbers which are multiples of both 3 and 5, print 'FizzBuzz'.
 
-a, b = 0, 1
+Input Format
+A single positive integer N.
 
-for i in range(n):
-    print(a, end=" " if i < n - 1 else "\n")
-    a, b = b, a + b
+Output Format
+N lines containing either the number or the corresponding string.
