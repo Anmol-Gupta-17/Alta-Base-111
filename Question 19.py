@@ -1,7 +1,10 @@
-Write a program that prints all integers from 1 to N, but skips all numbers that are multiples of 3 using the 'continue' statement.
+n = int(input())
 
-Input Format
-A single positive integer N.
+result = []
 
-Output Format
-Numbers from 1 to N (excluding multiples of 3) separated by spaces.
+for i in range(1, n + 1):
+    if i % 3 == 0:
+        continue
+    result.append(str(i))
+
+print(" ".join(result))
