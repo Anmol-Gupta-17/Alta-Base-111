@@ -1,7 +1,11 @@
-Write a program that continuously reads integers from input in a loop and sums them up. As soon as a negative number or zero is encountered, terminate the loop immediately using the 'break' statement and output the accumulated sum.
+numbers = input().split()
 
-Input Format
-A sequence of space-separated integers ending with a negative integer or zero.
+total = 0
 
-Output Format
-Print the total sum of positive integers entered before the break.
+for token in numbers:
+    num = int(token)
+    if num <= 0:
+        break
+    total += num
+
+print(total)
